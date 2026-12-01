@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-30T02:26:02+00:00",
+ "updatedAt": "2026-12-01T09:43:27+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "除外した診断から何を学べるか？ | ICU Talk #98",
-   "url": "https://www.youtube.com/watch?v=25zmyZduEJw",
-   "thumbnail": "https://i.ytimg.com/vi/25zmyZduEJw/mqdefault.jpg",
+   "title": "血管収縮薬 vs 強心薬 | ICUトーク #96",
+   "url": "https://www.youtube.com/watch?v=N4xsdz8lKE8",
+   "thumbnail": "https://i.ytimg.com/vi/N4xsdz8lKE8/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "除外した診断から何を学べるか？ | ICU Talk #98",
-   "url": "https://www.youtube.com/watch?v=25zmyZduEJw",
-   "thumbnail": "https://i.ytimg.com/vi/25zmyZduEJw/mqdefault.jpg",
+   "title": "血管収縮薬 vs 強心薬 | ICUトーク #96",
+   "url": "https://www.youtube.com/watch?v=N4xsdz8lKE8",
+   "thumbnail": "https://i.ytimg.com/vi/N4xsdz8lKE8/mqdefault.jpg",
    "metric": null
   }
  },
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "ICUで診断がつかないときに気をつけていること",
-   "url": "https://voicy.jp/channel/848405/8523372",
-   "date": "2026-11-26",
+   "title": "セミナーの作り方",
+   "url": "https://voicy.jp/channel/848405/8526145",
+   "date": "2026-12-01",
    "metric": null,
    "thumbnail": null
   },
