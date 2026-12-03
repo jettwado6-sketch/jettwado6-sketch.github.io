@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-02T16:34:07+00:00",
+ "updatedAt": "2026-12-03T20:51:34+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待しているのか？",
-   "url": "https://www.youtube.com/watch?v=QCeAb1KTiK8",
-   "thumbnail": "https://i.ytimg.com/vi/QCeAb1KTiK8/mqdefault.jpg",
+   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待するのか？",
+   "url": "https://www.youtube.com/watch?v=hpQL65ATL1U",
+   "thumbnail": "https://i.ytimg.com/vi/hpQL65ATL1U/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待しているのか？",
-   "url": "https://www.youtube.com/watch?v=QCeAb1KTiK8",
-   "thumbnail": "https://i.ytimg.com/vi/QCeAb1KTiK8/mqdefault.jpg",
+   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待するのか？",
+   "url": "https://www.youtube.com/watch?v=hpQL65ATL1U",
+   "thumbnail": "https://i.ytimg.com/vi/hpQL65ATL1U/mqdefault.jpg",
    "metric": null
   }
  },
@@ -48,7 +48,7 @@
    "title": "古くて新しいメイロン®︎",
    "url": "https://voicy.jp/channel/848405/7117573",
    "date": "2025-09-26",
-   "metric": "447 回再生",
+   "metric": "448 回再生",
    "thumbnail": null
   }
  }
