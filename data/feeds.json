@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-03T20:51:34+00:00",
+ "updatedAt": "2026-12-04T10:30:36+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待するのか？",
-   "url": "https://www.youtube.com/watch?v=hpQL65ATL1U",
-   "thumbnail": "https://i.ytimg.com/vi/hpQL65ATL1U/mqdefault.jpg",
+   "title": "ICU Talk #99：集中治療医はICU薬剤師に何を期待しているのか？",
+   "url": "https://www.youtube.com/watch?v=BOMXSoDA1vY",
+   "thumbnail": "https://i.ytimg.com/vi/BOMXSoDA1vY/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "ICUトーク #99：集中治療医はICU薬剤師に何を期待するのか？",
-   "url": "https://www.youtube.com/watch?v=hpQL65ATL1U",
-   "thumbnail": "https://i.ytimg.com/vi/hpQL65ATL1U/mqdefault.jpg",
+   "title": "ICU Talk #99：集中治療医はICU薬剤師に何を期待しているのか？",
+   "url": "https://www.youtube.com/watch?v=BOMXSoDA1vY",
+   "thumbnail": "https://i.ytimg.com/vi/BOMXSoDA1vY/mqdefault.jpg",
    "metric": null
   }
  },
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "セミナーの作り方",
-   "url": "https://voicy.jp/channel/848405/8526145",
-   "date": "2026-12-01",
+   "title": "稀だけど思い入れのある電撃性紫斑病",
+   "url": "https://voicy.jp/channel/848405/8563303",
+   "date": "2026-12-04",
    "metric": null,
    "thumbnail": null
   },
