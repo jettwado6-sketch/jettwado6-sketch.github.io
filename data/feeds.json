@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-07T02:15:04+00:00",
+ "updatedAt": "2026-12-08T06:58:41+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "ICUでは誰が何を担当するのか？プライマリーチームと集中治療医の役割分担 | ICU Talk #97",
-   "url": "https://www.youtube.com/watch?v=mMX2lppIeYc",
-   "thumbnail": "https://i.ytimg.com/vi/mMX2lppIeYc/mqdefault.jpg",
+   "title": "専門医同士の意見が割れたとき、誰が治療方針をまとめるのか？ | ICU Talk #97",
+   "url": "https://www.youtube.com/watch?v=lbv6ELWCrdA",
+   "thumbnail": "https://i.ytimg.com/vi/lbv6ELWCrdA/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "ICUでは誰が何を担当するのか？プライマリーチームと集中治療医の役割分担 | ICU Talk #97",
-   "url": "https://www.youtube.com/watch?v=mMX2lppIeYc",
-   "thumbnail": "https://i.ytimg.com/vi/mMX2lppIeYc/mqdefault.jpg",
+   "title": "専門医同士の意見が割れたとき、誰が治療方針をまとめるのか？ | ICU Talk #97",
+   "url": "https://www.youtube.com/watch?v=lbv6ELWCrdA",
+   "thumbnail": "https://i.ytimg.com/vi/lbv6ELWCrdA/mqdefault.jpg",
    "metric": null
   }
  },
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "稀だけど思い入れのある電撃性紫斑病",
-   "url": "https://voicy.jp/channel/848405/8563303",
-   "date": "2026-12-04",
+   "title": "飯塚病院でのレクチャー振り返り",
+   "url": "https://voicy.jp/channel/848405/8597801",
+   "date": "2026-12-08",
    "metric": null,
    "thumbnail": null
   },

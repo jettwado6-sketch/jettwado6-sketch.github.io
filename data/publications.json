@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-07T02:15:04+00:00",
+ "updatedAt": "2026-12-08T06:58:41+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 1979,
+  "citations": 1982,
   "since": 2016
  },
  "top": [
@@ -12,7 +12,7 @@
    "title": "A Randomized Trial of Intravenous Amino Acids for Kidney Protection",
    "journal": "N Engl J Med",
    "year": 2024,
-   "citations": 230,
+   "citations": 231,
    "doi": "10.1056/nejmoa2403769",
    "url": "https://doi.org/10.1056/nejmoa2403769",
    "position": "middle",
