@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-09T05:19:12+00:00",
+ "updatedAt": "2026-12-10T09:11:28+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 1945,
+  "citations": 1953,
   "since": 2016
  },
  "top": [
@@ -12,7 +12,7 @@
    "title": "A Randomized Trial of Intravenous Amino Acids for Kidney Protection",
    "journal": "N Engl J Med",
    "year": 2024,
-   "citations": 232,
+   "citations": 233,
    "doi": "10.1056/nejmoa2403769",
    "url": "https://doi.org/10.1056/nejmoa2403769",
    "position": "middle",
@@ -29,7 +29,7 @@
    "title": "An updated \"norepinephrine equivalent\" score in intensive care as a marker of shock severity",
    "journal": "Crit Care",
    "year": 2023,
-   "citations": 202,
+   "citations": 203,
    "doi": "10.1186/s13054-023-04322-y",
    "url": "https://doi.org/10.1186/s13054-023-04322-y",
    "position": "first",
@@ -46,7 +46,7 @@
    "title": "Continuous vs Intermittent Meropenem Administration in Critically Ill Patients With Sepsis: The MERCY Randomized Clinical Trial",
    "journal": "JAMA",
    "year": 2023,
-   "citations": 137,
+   "citations": 139,
    "doi": "10.1001/jama.2023.10598",
    "url": "https://doi.org/10.1001/jama.2023.10598",
    "position": "middle",
