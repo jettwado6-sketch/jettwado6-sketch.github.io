@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-14T09:20:41+00:00",
+ "updatedAt": "2026-12-15T15:15:51+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "乳酸値が高い＝輸液が必要？ | 敗血症の誤解 #2 | ICUトーク",
-   "url": "https://www.youtube.com/watch?v=Hs9PPgghdZA",
-   "thumbnail": "https://i.ytimg.com/vi/Hs9PPgghdZA/mqdefault.jpg",
+   "title": "【ICUトーク #100】論文の「結果」と、現場での「解釈」は別",
+   "url": "https://www.youtube.com/watch?v=mHpWY5mZM_8",
+   "thumbnail": "https://i.ytimg.com/vi/mHpWY5mZM_8/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "乳酸値が高い＝輸液が必要？ | 敗血症の誤解 #2 | ICUトーク",
-   "url": "https://www.youtube.com/watch?v=Hs9PPgghdZA",
-   "thumbnail": "https://i.ytimg.com/vi/Hs9PPgghdZA/mqdefault.jpg",
+   "title": "【ICUトーク #100】論文の「結果」と、現場での「解釈」は別",
+   "url": "https://www.youtube.com/watch?v=mHpWY5mZM_8",
+   "thumbnail": "https://i.ytimg.com/vi/mHpWY5mZM_8/mqdefault.jpg",
    "metric": null
   }
  },
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "ICUでの腎代替療法に関するクリニカル・パール",
-   "url": "https://voicy.jp/channel/848405/8621790",
-   "date": "2026-12-11",
+   "title": "【お便り回答】心房細動のICU退室後フォロー",
+   "url": "https://voicy.jp/channel/848405/8657279",
+   "date": "2026-12-15",
    "metric": null,
    "thumbnail": null
   },
