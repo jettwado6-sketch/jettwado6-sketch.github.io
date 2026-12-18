@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-17T01:42:07+00:00",
+ "updatedAt": "2026-12-18T00:11:45+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "#47 Low Blood Pressure After Cardiac Surgery: What to Check | ICU Care [Animated Remake]",
-   "url": "https://www.youtube.com/watch?v=QQam8suh3Wo",
-   "thumbnail": "https://i.ytimg.com/vi/QQam8suh3Wo/mqdefault.jpg",
+   "title": "敗血症の頻脈は抑えるべき？｜ICUトーク 第102回",
+   "url": "https://www.youtube.com/watch?v=ZjSt2fpSzxg",
+   "thumbnail": "https://i.ytimg.com/vi/ZjSt2fpSzxg/mqdefault.jpg",
    "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
-   "title": "#47 Low Blood Pressure After Cardiac Surgery: What to Check | ICU Care [Animated Remake]",
-   "url": "https://www.youtube.com/watch?v=QQam8suh3Wo",
-   "thumbnail": "https://i.ytimg.com/vi/QQam8suh3Wo/mqdefault.jpg",
+   "title": "敗血症の頻脈は抑えるべき？｜ICUトーク 第102回",
+   "url": "https://www.youtube.com/watch?v=ZjSt2fpSzxg",
+   "thumbnail": "https://i.ytimg.com/vi/ZjSt2fpSzxg/mqdefault.jpg",
    "metric": null
   }
  },
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "【お便り回答】心房細動のICU退室後フォロー",
-   "url": "https://voicy.jp/channel/848405/8657279",
-   "date": "2026-12-15",
+   "title": "心外術後のクリニカルパール",
+   "url": "https://voicy.jp/channel/848405/8678796",
+   "date": "2026-12-18",
    "metric": null,
    "thumbnail": null
   },
